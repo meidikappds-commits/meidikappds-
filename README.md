@@ -1,2 +1,0 @@
-# meidikappds-
-My codingan
